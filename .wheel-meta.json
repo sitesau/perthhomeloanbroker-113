@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1073,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-113",
+  "project": "home-loan-brokers-perth-documents-needed-d7e7a4e8f23115d0393478",
+  "parent_t1_ref": "perthhomeloanbroker-156",
+  "node_role": "feeder",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "home loan brokers perth documents needed",
+  "intended_url": "https://aumedia.neocities.org/home-loan-brokers-perth-documents-needed-d7e7a4e8f23115d0393478/",
+  "tier": "T2",
+  "writeback_nonce": "909e82c3d657b0c5",
+  "links": [
+    {
+      "target_url": "http://home-loan-brokers-perth-eligibility-8b38f2405ff886e303efd8b935f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://home-loan-brokers-perth-eligibility-8b38f2405ff886e303efd8b935f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
